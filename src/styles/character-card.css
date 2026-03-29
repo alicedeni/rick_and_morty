@@ -1,0 +1,112 @@
+.cc-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--rm-radius);
+  overflow: hidden;
+  background: var(--rm-bg-card);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(151, 206, 76, 0.25);
+  box-shadow:
+    0 0 0 1px rgba(0, 0, 0, 0.35),
+    0 10px 28px rgba(0, 0, 0, 0.42),
+    0 2px 8px rgba(0, 0, 0, 0.25);
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.cc-card:hover {
+  border-color: rgba(151, 206, 76, 0.5);
+  box-shadow:
+    0 0 0 1px rgba(151, 206, 76, 0.25),
+    0 0 28px rgba(151, 206, 76, 0.45),
+    0 0 56px rgba(0, 174, 193, 0.18),
+    0 18px 40px rgba(0, 0, 0, 0.55);
+}
+
+.cc-image-wrap {
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: linear-gradient(145deg, #1a2f28, #0d1814);
+}
+
+.cc-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  z-index: 0;
+}
+
+.cc-body {
+  padding: 1rem 1.1rem 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  flex: 1;
+}
+
+.cc-name {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--rm-text);
+  line-height: 1.25;
+}
+
+.cc-meta {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--rm-text-muted);
+}
+
+.cc-status-row {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.15rem;
+}
+
+.cc-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: var(--rm-radius);
+  flex-shrink: 0;
+}
+
+.cc-dot--alive {
+  background: var(--rm-alive);
+  box-shadow: 0 0 8px var(--rm-alive);
+}
+
+.cc-dot--dead {
+  background: var(--rm-dead);
+  box-shadow: 0 0 8px var(--rm-dead);
+}
+
+.cc-dot--unknown {
+  background: var(--rm-unknown);
+}
+
+.cc-status-text {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.cc-status--alive {
+  color: var(--rm-alive);
+}
+
+.cc-status--dead {
+  color: var(--rm-dead);
+}
+
+.cc-status--unknown {
+  color: var(--rm-unknown);
+}
